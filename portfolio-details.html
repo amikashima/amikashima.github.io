@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Portfolio Details - iPortfolio Bootstrap Template</title>
+  <title>Hostility or Hospitality? | Ami's Portfolio</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -55,17 +55,17 @@
     <nav id="navmenu" class="navmenu">
       <ul>
         <li>
-          <a href="https://amikashima.github.io/index.html#intro">
+          <a href="index.html#intro">
             <i class="bi bi-person navicon"></i> About
           </a>
         </li>
         <li>
-          <a href="https://amikashima.github.io/index.html#portfolio">
+          <a href="index.html#portfolio">
             <i class="bi bi-images navicon"></i> Projects
           </a>
         </li>
         <li>
-          <a href="https://amikashima.github.io/index.html#resume">
+          <a href="index.html#resume">
             <i class="bi bi-file-earmark-text navicon"></i> Resume
           </a>
         </li>
@@ -120,7 +120,7 @@
 
                 <div class="swiper-slide">
                   <img src="assets/img/portfolio/refugee-1.jpg" alt="">
-                  <p class="image-caption">1. Trends in sentiments of hostility and hospitability in the UK House of Commons</p>
+                  <p class="image-caption">1. Trends in sentiments of hostility and hospitality in the UK House of Commons</p>
                 </div>
 
                 <div class="swiper-slide">
@@ -155,19 +155,22 @@
               <h2>Hostility or Hospitality? MPs' Attitudes Towards Refugees in the UK Parliament</h2>
 
               <p>
-                The escalation in asylum caseloads in the UK has catalysed heated political debates over the fairness of the asylum system. 
-                To systematically analyse political rhetoric and attitudes toward refugees, I applied NLP methods to speech 
-                transcripts from the House of Commons between 2015 and 2023 
-                using data from <a href="https://hansard.parliament.uk/" target="_blank">Hansard</a>. 
-                Here are three key findings from my research: 
+                Migration has become one of the most prominent political issues in the UK, 
+                as reported by the <a href="https://migrationobservatory.ox.ac.uk/resources/briefings/uk-public-opinion-toward-immigration/" target="_blank">Migration Observatory</a>, 
+                and rising asylum caseloads have sparked heated debates over the fairness of the UK's asylum system.
+                For my undergraduate dissertation, I applied Natural Language Processing (NLP) 
+                to parliamentary speeches delivered in the House of Commons between 2015 and 2023, 
+                sourced from <a href="https://hansard.parliament.uk/" target="_blank">Hansard</a>.
+                Here are three of the most interesting findings from my research:
+              </p>
               
                 <h5><strong>1. Event-Driven Empathy and Hostility </strong></h5>
                 
                 <p>
-                Speech sentiment classification was performed using supervised machine learning (via <a href="https://scikit-learn.org/stable/" target="_blank">scikit-learn</a>), trained on a dataset of 600 manually labelled speeches.
-                The output revealed erratic, event-driven fluctuations in expressions of “hostility” and “hospitality”; for example, there was a very notable surge in hospitable sentiment following the arrival of Ukrainian refugees 
-                in 2022 followed by a spike in hostility toward those seeking protection through “illegal” means in 2023. 
-                
+                  I trained a machine learning model (via <a href="https://scikit-learn.org/stable/" target="_blank">scikit-learn</a>) on 600 manually labelled speeches to identify expressions of hostility and hospitality towards refugees. 
+                  The results showed that political sentiment was highly responsive to real-world events. 
+                  For example, expressions of hospitality surged following the arrival of Ukrainian refugees in 2022, 
+                  while hostility towards those seeking protection through irregular routes increased in 2023.  
                 </p>
               
                 <h5><strong>2. Divided or United? </strong></h5>
@@ -187,14 +190,12 @@
                 <p>
                 What makes NLP on parliamentary speeches especially interesting is that MPs have a level of freedom to <em>dissent from party affiliations</em> and express disapproval. 
                 This creates an opportunity to study intra-party politics; that is, disparities and disagreements in policy positions <em>within</em> a single political party. 
-                These nuances are not evident in UK Parliament voting records, where MPs typically vote in alignment with party directives, regardless of their personal positions. 
-                I used <a href="https://scikit-learn.org/stable/" target="_blank">Wordscore from Quanteda</a> to estimate MPs’ ideological positions along a left–right spectrum, 
+                These nuances are often less visible in UK Parliament voting records, where MPs typically vote in alignment with party directives, regardless of their personal positions. 
+                I used <a href="https://quanteda.io/reference/textmodel_wordscores.html" target="_blank">Wordscores from Quanteda</a> to estimate MPs’ rhetorical positions along a hostility–hospitality spectrum, 
                 which captured more "far-leaning" politicians who are more hostile or sympathetic in their rhetorics. 
               
                 <br><br>Further details about this project can be found on <a href="https://github.com/amikashima/Undergraduate-Dissertation" target="_blank">GitHub</a>.
                 </p>
-              </p>
-            </div>
           </div>
         </div>
 

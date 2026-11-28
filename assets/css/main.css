@@ -857,6 +857,13 @@ section,
   }
 }
 
+/* Disable scroll animations on project detail pages */
+.portfolio-details-page [data-aos] {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
 /*--------------------------------------------------------------
 # Starter Section Section
 --------------------------------------------------------------*/
